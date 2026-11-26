@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Neon Dashboard — illustrative composition, not a live screenshot</title>
+  <desc>DestorDev pixel-art branding on the left, shipped tabs and Windows controls above three connected native map lanes with working-flow highlights, active terminal below and status bar at the bottom. Optional files panel is closed.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="0.8" fill="#263b50"/></pattern>
+    <clipPath id="map-clip"><rect x="193" y="158" width="982" height="98"/></clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="#070c16"/>
+  <g stroke="#2a4057" stroke-width="1">
+    <path fill="#0c1321" d="M0 0h176v800H0zM176 0h1024v42H176zM176 772h1024v28H176z"/>
+    <rect x="184" y="50" width="1008" height="280" rx="5" fill="#070c16"/>
+    <rect x="184" y="50" width="1008" height="280" rx="5" fill="url(#dots)"/>
+    <rect x="184" y="338" width="1008" height="426" rx="5" fill="#0a101c" stroke="#61cfdf"/>
+    <path d="M184 366h1008M0 380h176M0 731h176" fill="none"/>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="12" fill="#d7e3ef">
+    <text x="12" y="27" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.5" fill="#f9f803c0">DESTORDEV</text>
+    <text x="150" y="27" fill="#a7b8cd">◧</text>
+    <text x="16" y="76" fill="#8599b3">Spaces</text>
+    <rect x="8" y="88" width="160" height="30" rx="5" fill="#243e55"/>
+    <text x="18" y="108">◇ circuit-lab</text>
+    <text x="18" y="141" fill="#a7b8cd">◇ release</text>
+    <text x="16" y="184" fill="#8599b3">remote / workstation</text>
+    <text x="18" y="211" fill="#a7b8cd">◇ renderer</text>
+    <text x="16" y="410" fill="#8599b3">Agents</text>
+    <text x="16" y="442">circuit-lab</text><circle cx="154" cy="438" r="3" fill="#61cfdf"/>
+    <text x="16" y="472" fill="#a7b8cd">release</text><text x="106" y="472" fill="#eeb777" font-size="10">Needs you</text>
+    <text x="16" y="502" fill="#a7b8cd">renderer</text><circle cx="154" cy="498" r="3" fill="#b0d77b"/>
+    <text x="16" y="754" fill="#a7b8cd">⚙ Settings</text>
+    <text x="16" y="782" fill="#8599b3">+ Add machine</text>
+    <rect x="187" y="7" width="190" height="29" rx="5" fill="#1a2a3e" stroke="#2a4057"/>
+    <text x="200" y="26">1. build interface</text><circle cx="353" cy="21" r="3" fill="#61cfdf"/>
+    <text x="393" y="26" fill="#a7b8cd">2. review</text>
+    <text x="872" y="26" fill="#a7b8cd">+　 Files　 Changes</text>
+    <g stroke="#a7b8cd" stroke-width="1.2" fill="none"><path d="M1100 22h12"/><rect x="1134" y="16" width="10" height="10"/><path d="m1168 16 10 10m0-10-10 10"/></g>
+    <text x="201" y="76" fill="#61cfdf" font-weight="600">LIVE MAP / Spaces → tabs → agents</text>
+    <rect x="1080" y="60" width="94" height="24" rx="3" fill="#0c1321" stroke="#2a4057"/>
+    <text x="1089" y="76" fill="#61cfdf" font-size="11">Herdr / main</text>
+    <g font-size="11" fill="#61cfdf" stroke="#2a4057">
+      <rect x="201" y="91" width="91" height="22" rx="3" fill="#243e55" stroke="#61cfdf"/>
+      <rect x="297" y="91" width="82" height="22" rx="3" fill="#0c1321"/>
+      <rect x="384" y="91" width="86" height="22" rx="3" fill="#0c1321"/>
+    </g>
+    <g font-size="11" fill="#61cfdf"><text x="208" y="106">1 SPACES →</text><text x="304" y="106">2 TABS →</text><text x="391" y="106">3 AGENTS</text></g>
+    <text x="201" y="134" fill="#61cfdf" font-weight="600">1 / SPACES</text><text x="287" y="134" fill="#a7b8cd" font-size="10">3</text>
+    <text x="541" y="134" fill="#b7a0ec" font-weight="600">2 / TABS</text><text x="609" y="134" fill="#a7b8cd" font-size="10">2</text>
+    <text x="881" y="134" fill="#61cfdf" font-weight="600">3 / AGENTS</text><text x="965" y="134" fill="#a7b8cd" font-size="10">1</text>
+    <g font-size="10" fill="#a7b8cd"><text x="201" y="151">All machines</text><text x="541" y="151">local / circuit-lab</text><text x="881" y="151">1. build interface</text></g>
+    <g clip-path="url(#map-clip)">
+      <rect x="201" y="160" width="292" height="70" rx="5" fill="#243e55" stroke="#61cfdf"/>
+      <text x="211" y="180">◆ circuit-lab</text><text x="211" y="198" fill="#a7b8cd" font-size="10">local / 2 tabs</text><text x="211" y="218" fill="#61cfdf" font-size="11">working</text>
+      <rect x="541" y="160" width="292" height="70" rx="5" fill="#243e55" stroke="#b7a0ec"/>
+      <text x="551" y="180">◆ 1. build interface</text><text x="551" y="198" fill="#a7b8cd" font-size="10">local / circuit-lab</text><text x="551" y="218" fill="#61cfdf" font-size="11">working</text>
+      <rect x="881" y="160" width="293" height="70" rx="5" fill="#101b2b" stroke="#2a4057"/>
+      <text x="891" y="180">◇ Building the dashboard</text><text x="891" y="198" fill="#a7b8cd" font-size="10">t7 / local / circuit-lab → 1. build interface</text><text x="891" y="218" fill="#61cfdf" font-size="11">working</text>
+      <rect x="201" y="237" width="292" height="70" rx="5" fill="#101b2b" stroke="#2a4057"/>
+      <text x="211" y="257">◇ release</text>
+      <rect x="541" y="237" width="292" height="70" rx="5" fill="#101b2b" stroke="#2a4057"/>
+      <text x="551" y="257">◇ 2. review</text>
+    </g>
+    <g stroke="#61cfdf" fill="none"><path d="M500 212h24m-6-5 6 5-6 5M840 212h24m-6-5 6 5-6 5"/></g>
+    <g fill="#f9f803c0"><rect x="505" y="210" width="7" height="3" rx="1"/><rect x="845" y="210" width="7" height="3" rx="1"/></g>
+    <g font-size="11" fill="#61cfdf"><text x="201" y="284">‹　 1/1　 ›</text><text x="541" y="284">‹　 1/1　 ›</text><text x="881" y="284">‹　 1/1　 ›</text></g>
+    <text x="201" y="315" fill="#a7b8cd" font-size="10">←→ stage · ↑↓ node · Enter open · PgUp/PgDn · Esc terminal · M main</text>
+    <text x="200" y="357" fill="#a7b8cd">Terminal / circuit-lab</text><text x="1110" y="357" fill="#8599b3">split　zoom</text>
+    <text x="191" y="790" fill="#a7b8cd" font-size="11">This computer　 ·　 main　 ·　 3 agents　 ·　 1 needs you</text>
+    <text x="1108" y="790" fill="#8599b3" font-size="11">commands</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="13" fill="#d7e3ef">
+    <text x="202" y="393" fill="#61cfdf">PS circuit-lab&gt;</text><text x="332" y="393"> build interface</text>
+    <text x="202" y="425" fill="#b7a0ec">Spaces → tabs → agents</text>
+    <text x="202" y="449" fill="#a7b8cd">Live terminal workspace. Existing splits remain available.</text>
+    <text x="202" y="485" fill="#b0d77b">✓ Theme tokens loaded</text>
+    <text x="202" y="509" fill="#b0d77b">✓ Connected-stage map ready</text>
+    <text x="202" y="545" fill="#eeb777">Illustrative preview — terminal output is not a captured session.</text>
+    <text x="202" y="581" fill="#61cfdf">PS circuit-lab&gt; ▌</text>
+  </g>
+</svg>
